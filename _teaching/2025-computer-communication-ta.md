@@ -1,5 +1,5 @@
 ---
-title: "Computer Communication"
+title: "EITF45 – Computer Communication"
 collection: teaching
 type: "Teaching Assistant"
 permalink: /teaching/computer-communication
@@ -9,4 +9,4 @@ period: "2025 – 2026"
 location: "Lund, Sweden"
 ---
 
-Teaching assistant for the course **Computer Communication** at Lund University in 2025 and 2026.
+Teaching assistant for the laboratory sessions of **EITF45 – Computer Communication** (computer networks) at Lund University in 2025 and 2026.

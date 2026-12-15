@@ -48,18 +48,18 @@ My research interests lie in the realm of software engineering, particularly wit
 
 <ul class="teaching">
   <li>
-    <span class="teaching__role">Teaching Assistant · Lund University</span>
-    <span class="teaching__course">Computer Communication</span>
+    <span class="teaching__role">Teaching Assistant (Lab Sessions) · Lund University</span>
+    <span class="teaching__course">EITF45 – Computer Communication</span>
     <span class="teaching__year">2025 – 2026</span>
   </li>
   <li>
-    <span class="teaching__role">Teaching Assistant · Lund University</span>
-    <span class="teaching__course">Computer Architecture</span>
+    <span class="teaching__role">Teaching Assistant (Lab Sessions) · Lund University</span>
+    <span class="teaching__course">EITF20 – Computer Architecture</span>
     <span class="teaching__year">2026</span>
   </li>
   <li>
     <span class="teaching__role">Lecturer · Phenikaa University, School of Computing</span>
-    <span class="teaching__course">Data Processing with Python · Computer Architecture · Cloud Computing</span>
+    <span class="teaching__course">Data Processing with Python · CSE703023 – Computer Architecture · CSE702011 – Cloud Computing</span>
     <span class="teaching__year">2024</span>
   </li>
 </ul>

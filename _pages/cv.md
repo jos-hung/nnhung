@@ -56,7 +56,7 @@ Work Experience
   <div class="cv-entry__role">Doctoral Researcher, Department of Electrical and Information Technology · Lund, Sweden</div>
   <ul>
     <li>Research on algorithms for XR and edge computing in 6G systems.</li>
-    <li>Teaching duty (20%): teaching assistant for <em>Computer Communication</em> (2025, 2026) and <em>Computer Architecture</em> (2026).</li>
+    <li>Teaching duty (20%): teaching assistant for the laboratory sessions of <em>EITF45 – Computer Communication</em> (2025, 2026) and <em>EITF20 – Computer Architecture</em> (2026).</li>
   </ul>
 </div>
 
@@ -64,7 +64,7 @@ Work Experience
   <div class="cv-entry__head"><span class="cv-entry__org">Phenikaa University</span><span class="cv-entry__date">2025 – Present</span></div>
   <div class="cv-entry__role">Researcher and Lecturer, School of Computing (on temporary leave) · Hanoi, Vietnam</div>
   <ul>
-    <li>Taught undergraduate courses in <em>Cloud Computing</em>, <em>Computer Architecture</em> and <em>Data Processing with Python</em>.</li>
+    <li>Taught undergraduate courses in <em>CSE702011 – Cloud Computing</em>, <em>CSE703023 – Computer Architecture</em> and <em>Data Processing with Python</em>.</li>
     <li>Supervised and conducted research with students in the ICNL Lab.</li>
     <li>Contributed to research in networked systems, optimization and applied AI.</li>
   </ul>

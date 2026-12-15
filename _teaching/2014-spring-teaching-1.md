@@ -11,5 +11,5 @@ location: "Hanoi, Vietnam"
 Courses taught:
 
 - Data Processing with Python
-- Computer Architecture
-- Cloud Computing
+- CSE703023 – Computer Architecture
+- CSE702011 – Cloud Computing
