@@ -65,6 +65,7 @@ Work Experience
   <div class="cv-entry__role">Researcher and Lecturer, School of Computing (on temporary leave) · Hanoi, Vietnam</div>
   <ul>
     <li>Taught undergraduate courses in <em>CSE702011 – Cloud Computing</em>, <em>CSE703023 – Computer Architecture</em> and <em>CSE702031 – Data Analysis with Python</em>.</li>
+    <li>Taught the project course <em>CSE703014 – Interdisciplinary Project</em> (2025).</li>
     <li>Supervised and conducted research with students in the ICNL Lab.</li>
     <li>Contributed to research in networked systems, optimization and applied AI.</li>
   </ul>

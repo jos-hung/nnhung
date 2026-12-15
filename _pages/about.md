@@ -59,6 +59,11 @@ My research interests lie in the realm of software engineering, particularly wit
   </li>
   <li>
     <span class="teaching__role">Lecturer · Phenikaa University, School of Computing</span>
+    <span class="teaching__course">CSE703014 – Interdisciplinary Project</span>
+    <span class="teaching__year">2025</span>
+  </li>
+  <li>
+    <span class="teaching__role">Lecturer · Phenikaa University, School of Computing</span>
     <span class="teaching__course">CSE702031 – Data Analysis with Python · CSE703023 – Computer Architecture · CSE702011 – Cloud Computing</span>
     <span class="teaching__year">2024</span>
   </li>
